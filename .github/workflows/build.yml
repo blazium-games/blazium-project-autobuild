@@ -46,7 +46,7 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Build Game
-        uses: blazium-engine/export-blazium-game@master
+        uses: blazium-games/export-blazium-game@master
         with:
           blazium-version: ${{ env.BLAZIUM_VERSION }}
           game-name: ${{ env.GAME_NAME }}
