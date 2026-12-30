@@ -26,7 +26,7 @@ env:
   IOS_PACKAGE: app.blazium.game
 ```
 
-For information on how to set up the secrets, refer to the [Export Blazium Game](https://github.com/blazium-engine/export-blazium-game) Github Action:
+For information on how to set up the secrets, refer to the [Export Blazium Game](https://github.com/blazium-games/export-blazium-game) Github Action:
 
 Apple Secrets:
 
